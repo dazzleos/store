@@ -18,5 +18,6 @@
         .{ .repository = "dazzleos/globe" },
         .{ .repository = "dazzleos/develop" },
         .{ .repository = "dazzleos/geppetto" },
+        .{ .repository = "dazzleos/parrot" },
     },
 }
