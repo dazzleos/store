@@ -6,10 +6,10 @@
 .{
     .system = .{ .repository = "dazzleos/dazzle" },
     .languages = .{
-        .{ .name = "dazzle-language-ja", .language = "ja", .title = "Japanese input", .description = "Converts kana to kanji a phrase at a time, and shows every kanji" },
-        .{ .name = "dazzle-language-zh", .language = "zh", .title = "Chinese", .description = "Shows every Chinese character, and speaks Mandarin" },
-        .{ .name = "dazzle-language-ru", .language = "ru", .title = "Russian speech", .description = "Speaks Russian" },
-        .{ .name = "dazzle-language-ko", .language = "ko", .title = "Korean", .description = "Shows every Hangul syllable" },
+        .{ .name = "dazzle-language-ja", .language = "ja", .title = "Japanese language support", .description = "Full support for Japanese" },
+        .{ .name = "dazzle-language-zh", .language = "zh", .title = "Chinese language support", .description = "Full support for Chinese" },
+        .{ .name = "dazzle-language-ru", .language = "ru", .title = "Russian language support", .description = "Full support for Russian" },
+        .{ .name = "dazzle-language-ko", .language = "ko", .title = "Korean language support", .description = "Full support for Korean" },
     },
     .apps = .{
         .{ .repository = "dazzleos/files" },

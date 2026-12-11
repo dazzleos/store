@@ -376,7 +376,7 @@ test "the store.zon lists repositories, each with the build it is held at, if an
     var arena = std.heap.ArenaAllocator.init(std.testing.allocator);
     defer arena.deinit();
     const store = try parseStore(arena.allocator(),
-        \\.{ .system = .{ .repository = "dazzleos/dazzle" }, .languages = .{ .{ .name = "dazzle-language-ja", .language = "ja", .title = "Japanese input" } }, .apps = .{ .{ .repository = "dazzleos/files" }, .{ .repository = "dazzleos/motu", .build = "build-abc1234" } } }
+        \\.{ .system = .{ .repository = "dazzleos/dazzle" }, .languages = .{ .{ .name = "dazzle-language-ja", .language = "ja", .title = "Japanese language support" } }, .apps = .{ .{ .repository = "dazzleos/files" }, .{ .repository = "dazzleos/motu", .build = "build-abc1234" } } }
     , "store.zon");
     try std.testing.expectEqual(@as(usize, 2), store.apps.len);
     try std.testing.expectEqualStrings("", store.apps[0].build);
@@ -448,7 +448,7 @@ test "a language pack, versioned as the system it was built with" {
     defer arena.deinit();
     const a = arena.allocator();
     const os: App = .{ .name = "dazzle", .title = "Dazzle", .description = "", .version = "a7a5ecb-adb947547", .time = 7, .icon = "icon.png", .file = "dazzle-os.tar.xz", .size = 1, .sha256 = "" };
-    const l: Store.Language = .{ .name = "dazzle-language-ja", .language = "ja", .title = "Japanese input" };
+    const l: Store.Language = .{ .name = "dazzle-language-ja", .language = "ja", .title = "Japanese language support" };
     const entry = try languagePack(a, l, os, "dazzle-language-ja.tar.xz", "abc");
     try std.testing.expectEqualStrings("a7a5ecb", entry.version);
     try std.testing.expectEqual(@as(u64, 7), entry.time);
