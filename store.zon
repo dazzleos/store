@@ -22,5 +22,6 @@
         .{ .repository = "dazzleos/develop" },
         .{ .repository = "dazzleos/geppetto" },
         .{ .repository = "dazzleos/parrot" },
+        .{ .repository = "dazzleos/piano" },
     },
 }
